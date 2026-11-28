@@ -1,3 +1,4 @@
+fpath=($HOME/projects/payaus/bin/completions $fpath)
 export ZSH=$HOME/.oh-my-zsh
 
 ZSH_THEME="minimal"
@@ -66,3 +67,9 @@ bindkey -s '^F' 'ff\n'
 
 export COMPOSE_DOCKER_CLI_BUILD=1
 export DOCKER_BUILDKIT=1
+
+export PATH="/opt/homebrew/opt/postgresql@17/bin:$PATH"
+
+# eMudhra 2026-10: mise Rubies read Apple's stale /etc/ssl/cert.pem; use brew's bundle instead
+# export SSL_CERT_FILE="$(brew --prefix)/etc/ca-certificates/cert.pem"
+export NODE_EXTRA_CA_CERTS="$(brew --prefix)/etc/ca-certificates/cert.pem"
